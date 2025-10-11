@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import "../styles/feed.css";
 
 export default function FeedItem({ feed, feeds, setFeeds }) {
     const [liked, setLiked] = useState(false);
@@ -32,7 +33,8 @@ export default function FeedItem({ feed, feeds, setFeeds }) {
                 padding: "10px",
             }}
         >
-            <img src={feed.image} alt="post" style={{ width: "100%" }} />
+            <img src={feed.image} alt="post" className="feed-image" />
+
             <p>{feed.caption}</p>
             <button onClick={toggleLike}>
                 {liked ? "❤️" : "🤍"} {feed.likes}

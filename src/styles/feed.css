@@ -1,0 +1,17 @@
+/* Feed.css */
+
+/* 모든 피드 이미지 공통 스타일 */
+.feed-image {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease-in-out;
+}
+
+.feed-image:hover {
+    transform: scale(1.02); /* 살짝 확대 효과 */
+}

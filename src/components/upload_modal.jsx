@@ -1,5 +1,4 @@
 //이미지 업로드(임시 미리보기)와 텍스트 작성
-
 import React, { useState } from "react";
 
 export default function UploadModal({ onUpload, onClose }) {
