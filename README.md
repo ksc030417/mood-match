@@ -1,70 +1,47 @@
-# Getting Started with Create React App
+# 🌈 MoodMatch – 감정 기반 무드 피드 프로젝트
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+> 감정과 색으로 나를 표현하는 공간, **MoodMatch**  
+> 이곳에서는 사용자가 자신만의 분위기와 감정을 이미지로 공유하고,  
+> 다른 사람들의 감정 피드에 공감(❤️)과 댓글(💬)을 남길 수 있습니다.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## 📸 주요 기능 (Feed Part)
 
-### `npm start`
+| 기능 | 설명 |
+|------|------|
+| 📷 **이미지 업로드** | 사진과 감정(캡션)을 함께 업로드할 수 있습니다. |
+| ❤️ **좋아요 기능** | 게시물에 좋아요를 누르고 해제할 수 있습니다. |
+| 💬 **댓글 기능** | 게시글에 댓글을 작성하고 소통할 수 있습니다. |
+| 🧭 **피드 정렬** | 업로드된 게시물은 최신순으로 정렬됩니다. |
+| 📱 **정사각형 이미지 표시** | 인스타그램 스타일로 이미지가 1:1 비율로 잘려 표시됩니다. |
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 🛠️ 기술 스택
 
-### `npm test`
+| 영역 | 기술 |
+|------|------|
+| **Frontend** | React (CRA) + JSX + CSS-in-JS |
+| **State Management** | useState / props drilling |
+| **Backend (연동 예정)** | Node.js + Express + MariaDB |
+| **Image Upload (추후)** | Firebase Storage or Cloudinary |
+| **Version Control** | Git + GitHub |
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🧱 프로젝트 구조
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+```bash
+src/
+ ├─ components/
+ │   ├─ feed_item.jsx        # 피드 카드 (좋아요 / 댓글)
+ │   ├─ fee_list.jsx        # 피드 목록
+ │   ├─ upload_modal.jsx     # 이미지 업로드 창
+ │   └─ comment_modal.jsx    # 댓글 모달 (추가 예정)
+ ├─ pages/
+ │   └─ feedpages.jsx        # 피드 전체 페이지
+ ├─ assets/  # 아직 추가되지 않음
+ │
+ ├─ App.js
+ └─ index.js
