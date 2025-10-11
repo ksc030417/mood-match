@@ -35,13 +35,13 @@
 ```bash
 src/
  ├─ components/
- │   ├─ FeedItem.jsx        # 피드 카드 (좋아요 / 댓글)
- │   ├─ FeedList.jsx        # 피드 목록
- │   ├─ UploadModal.jsx     # 이미지 업로드 창
- │   └─ CommentModal.jsx    # 댓글 모달 (추가 예정)
+ │   ├─ feed_item.jsx        # 피드 카드 (좋아요 / 댓글)
+ │   ├─ fee_list.jsx        # 피드 목록
+ │   ├─ upload_modal.jsx     # 이미지 업로드 창
+ │   └─ comment_modal.jsx    # 댓글 모달 (추가 예정)
  ├─ pages/
- │   └─ FeedPage.jsx        # 피드 전체 페이지
- ├─ assets/
- │   └─ sample.jpg          # 샘플 이미지
+ │   └─ feedpages.jsx        # 피드 전체 페이지
+ ├─ assets/  # 아직 추가되지 않음
+ │
  ├─ App.js
  └─ index.js
